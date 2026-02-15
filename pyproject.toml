@@ -1,0 +1,19 @@
+[project]
+name = "ga-lite"
+version = "0.1.0"
+description = "Composable genetic algorithm framework for optimization experiments"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+ dev = ["pytest>=8.0.0", "pytest-benchmark>=4.0.0"]
+
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+pythonpath = ["src"]
